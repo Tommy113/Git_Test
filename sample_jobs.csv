@@ -1,0 +1,5 @@
+job_id,job_name,hours,hourly_rate,material_cost,other_cost,price_charged
+1,Kitchen Remodel,80,55,4200,600,12000
+2,Bathroom Upgrade,45,52,1900,350,6800
+3,Deck Build,60,50,3000,400,9200
+4,Emergency Repair,12,65,180,90,1900
